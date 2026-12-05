@@ -1,0 +1,12 @@
+{
+  "name": "ci-cd-exercices",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/calcul.test.cjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}
